@@ -3,6 +3,10 @@
 Status: DRAFT. 5 phases x 4 milestones = 20 (4/phase confirmed by Brad).
 Rewards: every phase and final reward is `^` (no official reward IDs, no item transfers).
 
+## Save target
+
+Slot 4, "EXPEDITION - test2" (`save7.hg`, Steam storage, `%APPDATA%\HelloGames\NMS\st_<steamid>`). Back it up with `nms_backup.py snapshot` before any install, and verify `accountdata.hg` is unchanged afterwards.
+
 ## How to read this
 
 - **Mission IDs are real.** Every ID below is taken from `docs/feasibility/mission-ids.tsv` in Beneath-the-Void (425 IDs read from the generator's official expedition files; the "Used in" column is expedition numbers).
@@ -109,9 +113,8 @@ Template: the builder takes an official season file (`AQUARIUS_R2.JSON`) from `e
 ## Open questions for Brad
 
 1. Which Phase V options to test first (my suggestion: `FARMER`, `BUILD_PART` for #2/#3, `DISCO_NAME` for #4).
-2. Which save slot will be used?
-3. Should I copy the helper scripts into this repo now, or keep them in Beneath-the-Void and reference them?
-4. `main` doesn't exist yet in Dream-weavers. Push anything to it, or I'll open the PR against whatever you create.
+2. Should I copy the helper scripts into this repo now, or keep them in Beneath-the-Void and reference them?
+3. `main` doesn't exist yet in Dream-weavers. Push anything to it, or I'll open the PR against whatever you create.
 
 ## Next steps
 
