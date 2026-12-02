@@ -116,8 +116,12 @@ Template: the builder takes an official season file (`AQUARIUS_R2.JSON`) from `e
 2. Should I copy the helper scripts into this repo now, or keep them in Beneath-the-Void and reference them?
 3. `main` doesn't exist yet in Dream-weavers. Push anything to it, or I'll open the PR against whatever you create.
 
+## Status
+
+The Gate 1 build config is in `expedition/season.json` (profiles `gate1`, `gate1b`, `full`). Run steps are in `docs/run-checklist.md`.
+
 ## Next steps
 
-1. Gate 1 profile: a tiny season with Phase I plus the Phase V candidates, to see what loads and completes.
+1. Gate 1 profile (done, awaiting a run): a tiny season with Phase I plus the Phase V candidates, to see what loads and completes.
 2. Look up `BUILD_PART` IDs.
 3. Language-mod stub for the `*_LONG` keys and the final transmission.
