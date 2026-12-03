@@ -1,0 +1,98 @@
+{
+ "SeasonId": 1,
+ "SeasonNumber": 1,
+ "DisplayNumber": 1,
+ "EndTimeUTC": 0,
+ "Hash": 123,
+ "Title": "GAMEMODE_SEASONAL",
+ "Description": "FAKE_DESC",
+ "Summary": "FAKE_SUMMARY",
+ "SeasonName": "^FAKE_NAME",
+ "SeasonNameUpper": "^FAKE_NAME_U",
+ "MainMissionTitle": "^FAKE_T",
+ "MainMissionMessage": "^FAKE_M",
+ "FinalReward": "^RS_FAKE_COMPLETE",
+ "FinalRewardSwitchAlt": "^",
+ "FinalRewardDescription": "",
+ "InitialJoaoBox": {
+  "Title": "^FAKE",
+  "Description": "^FAKE",
+  "Points": [
+   {
+    "Text": "^FAKE",
+    "PointState": "Statement",
+    "InsertItemName": "^"
+   }
+  ]
+ },
+ "InitialJoaoBoxNoMainSave": {
+  "Title": "^FAKE",
+  "Description": "^FAKE",
+  "Points": []
+ },
+ "Stages": [
+  {
+   "Title": "^S1",
+   "Description": "^S1D",
+   "Milestones": [
+    {
+     "Mission": "^FIND_SHIP",
+     "Title": "^X",
+     "TitleUpper": "^X",
+     "Description": "^X",
+     "DescriptionDone": "^X",
+     "LogDescOverride": "^",
+     "IdToUseInMissionData": "^",
+     "Amount": 1,
+     "StageIndex": 0,
+     "MilestoneIndex": 0,
+     "RendezvousIndex": -1,
+     "Reward": "^RS_FAKE_ITEMS",
+     "RewardSwitchAlt": "^",
+     "RewardDescription": "",
+     "IsOptional": false,
+     "IsRendezvous": false,
+     "IsStageControl": false
+    },
+    {
+     "Mission": "^PARTY_PLANET1",
+     "Title": "^X",
+     "TitleUpper": "^X",
+     "Description": "^X",
+     "DescriptionDone": "^X",
+     "LogDescOverride": "^",
+     "IdToUseInMissionData": "^",
+     "Amount": 600,
+     "StageIndex": 0,
+     "MilestoneIndex": 0,
+     "RendezvousIndex": -1,
+     "Reward": "^RS_FAKE_ITEMS",
+     "RewardSwitchAlt": "^",
+     "RewardDescription": "",
+     "IsOptional": false,
+     "IsRendezvous": true,
+     "IsStageControl": false
+    },
+    {
+     "Mission": "^STAGE1",
+     "Title": "^X",
+     "TitleUpper": "^X",
+     "Description": "^X",
+     "DescriptionDone": "^X",
+     "LogDescOverride": "^",
+     "IdToUseInMissionData": "^",
+     "Amount": 1,
+     "StageIndex": 0,
+     "MilestoneIndex": 0,
+     "RendezvousIndex": -1,
+     "Reward": "^RS_FAKE_PHASE",
+     "RewardSwitchAlt": "^",
+     "RewardDescription": "",
+     "IsOptional": false,
+     "IsRendezvous": false,
+     "IsStageControl": false
+    }
+   ]
+  }
+ ]
+}

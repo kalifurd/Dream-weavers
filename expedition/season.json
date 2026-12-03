@@ -1,0 +1,222 @@
+{
+  "_comment": "The Dreamers season definition. Built into SEASON_DATA_CACHE_S22.JSON by tools/build_season.py. Text lives in expedition/text/en.json by key (prefix DREAMERS). Mission IDs come from docs/feasibility/mission-ids.tsv; only DIVE_DEEP is proven in a custom season. Params starting TODO_ block the full build until filled in. Each stage gets an auto-appended STAGEn control milestone. See design/milestones.md.",
+  "season": {
+    "key_prefix": "DREAMERS",
+    "season_id": 901,
+    "display_number": 901,
+    "end_time_utc": 2893423600,
+    "name_key": "DREAMERS_SEASON_NAME",
+    "description_key": "DREAMERS_SEASON_DESC",
+    "summary_key": "DREAMERS_SEASON_SUMMARY",
+    "main_mission_title_key": "DREAMERS_MAIN_TITLE",
+    "main_mission_message_key": "DREAMERS_MAIN_MSG",
+    "intro": {
+      "title_key": "DREAMERS_INTRO_TITLE",
+      "description_key": "DREAMERS_INTRO_DESC",
+      "points": [
+        "DREAMERS_INTRO_P1",
+        "DREAMERS_INTRO_P2",
+        "DREAMERS_INTRO_P3",
+        "DREAMERS_INTRO_P4"
+      ]
+    },
+    "final_reward": "^"
+  },
+  "stages": [
+    {
+      "key": "P1",
+      "title_key": "DREAMERS_P1_TITLE",
+      "description_key": "DREAMERS_P1_DESC",
+      "milestones": [
+        {
+          "id": "P1M1",
+          "mission": "FIND_SHIP",
+          "amount": 1
+        },
+        {
+          "id": "P1M2",
+          "mission": "VISIT_RUINS",
+          "amount": 1
+        },
+        {
+          "id": "P1M3",
+          "mission": "VISIT_TOWER",
+          "amount": 1,
+          "notes": "Candidate; seen only in expedition 13. Fallback SIGNAL_BOOSTER"
+        },
+        {
+          "id": "P1M4",
+          "mission": "LEAVE_SYSTEM",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "key": "P2",
+      "title_key": "DREAMERS_P2_TITLE",
+      "description_key": "DREAMERS_P2_DESC",
+      "milestones": [
+        {
+          "id": "P2M1",
+          "mission": "W_PLANET_LUSH",
+          "amount": 80,
+          "notes": "Fallback BASIC_SCAN_PLA 5"
+        },
+        {
+          "id": "P2M2",
+          "mission": "DIVE_DEEP",
+          "amount": 60,
+          "score": "proven"
+        },
+        {
+          "id": "P2M3",
+          "mission": "RUIN_LOOT",
+          "amount": 3,
+          "notes": "Fallback PROC_PRODS 3"
+        },
+        {
+          "id": "P2M4",
+          "mission": "WORDS_ALL",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "key": "P3",
+      "title_key": "DREAMERS_P3_TITLE",
+      "description_key": "DREAMERS_P3_DESC",
+      "milestones": [
+        {
+          "id": "P3M1",
+          "mission": "GOT_BURIED_PROP",
+          "amount": 3
+        },
+        {
+          "id": "P3M2",
+          "mission": "CRE_WEIRD",
+          "amount": 1
+        },
+        {
+          "id": "P3M3",
+          "mission": "DISC_SYSTEM",
+          "amount": 3
+        },
+        {
+          "id": "P3M4",
+          "mission": "PROC_PRODS",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "key": "P4",
+      "title_key": "DREAMERS_P4_TITLE",
+      "description_key": "DREAMERS_P4_DESC",
+      "milestones": [
+        {
+          "id": "P4M1",
+          "mission": "PARTY_PLANET1",
+          "amount": 600,
+          "rendezvous": true,
+          "notes": "Needs ScanEvent/UA target; fallback DISC_WAYPOINT 16"
+        },
+        {
+          "id": "P4M2",
+          "mission": "DIVE_DEEP",
+          "amount": 150,
+          "score": "proven",
+          "calibrate": true
+        },
+        {
+          "id": "P4M3",
+          "mission": "MEDITATION",
+          "amount": 60,
+          "notes": "Candidate; fallback VISIT_TOWER"
+        },
+        {
+          "id": "P4M4",
+          "mission": "SPACE_STATION",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "key": "P5",
+      "title_key": "DREAMERS_P5_TITLE",
+      "description_key": "DREAMERS_P5_DESC",
+      "milestones": [
+        {
+          "id": "P5M1",
+          "mission": "FARMER",
+          "amount": 20,
+          "notes": "First Phase V test; consider 5"
+        },
+        {
+          "id": "P5M2",
+          "mission": "BUILD_PART",
+          "param": "TODO_MONUMENT_PART_ID",
+          "amount": 1,
+          "notes": "Look up a decorative/statue base part ID. Fallback BUILD_MULTI"
+        },
+        {
+          "id": "P5M3",
+          "mission": "BUILD_PART",
+          "param": "TODO_SOUND_PART_ID",
+          "amount": 1,
+          "notes": "Look up a sound-making base part ID. Fallback HOLO_DISCO_0"
+        },
+        {
+          "id": "P5M4",
+          "mission": "DISCO_NAME",
+          "amount": 1,
+          "notes": "Rename a discovery; second Phase V test. Fallback BUILD_MULTI"
+        }
+      ]
+    }
+  ],
+  "profiles": {
+    "gate1": {
+      "_comment": "Gate 1: one milestone per phase, all short. Tests candidate IDs and Phase V planting (FARMER).",
+      "milestones": [
+        "P1M1",
+        "P2M2",
+        "P3M2",
+        "P4M3",
+        "P5M1"
+      ],
+      "overrides": {
+        "P2M2": {
+          "amount": 20
+        },
+        "P4M3": {
+          "amount": 10
+        },
+        "P5M1": {
+          "amount": 5
+        }
+      }
+    },
+    "gate1b": {
+      "_comment": "Same as gate1 but Phase V tests DISCO_NAME instead of FARMER.",
+      "milestones": [
+        "P1M1",
+        "P2M2",
+        "P3M2",
+        "P4M3",
+        "P5M4"
+      ],
+      "overrides": {
+        "P2M2": {
+          "amount": 20
+        },
+        "P4M3": {
+          "amount": 10
+        }
+      }
+    },
+    "full": {
+      "_comment": "All 20 milestones. Blocked until the TODO part IDs are filled in (or build with --allow-todo).",
+      "milestones": "*"
+    }
+  }
+}

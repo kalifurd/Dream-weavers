@@ -1,0 +1,8 @@
+# Built season files and local save backups never go in git.
+build/
+backups/
+# Official season templates are Hello Games data: keep them local only.
+expedition/templates/*
+!expedition/templates/README.md
+__pycache__/
+*.pyc
